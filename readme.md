@@ -1,7 +1,8 @@
 # PHP Resort Management System (College Project)
 
-This is a web-based system developed as part of my college coursework.
-It was built using PHP and MySQL and focuses on basic CRUD operations,
+This was my **first web-based system**, developed as part of my college coursework.
+Before this, I mainly worked with C# for desktop applications, so PHP was entirely new to me.
+The system was built using PHP and MySQL and focuses on basic CRUD operations,
 authentication, and reservation management.
 
 ## Tech Stack
@@ -26,4 +27,3 @@ I am currently transitioning to modern technologies such as
 ## Purpose
 Included in this repository to document my learning progress
 and experience with backend web development.
-
