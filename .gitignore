@@ -1,0 +1,14 @@
+# Environment / credentials
+.env
+config.php
+
+# XAMPP / local files
+/mysql/
+/htdocs/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log

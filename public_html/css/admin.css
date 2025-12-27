@@ -1,0 +1,19 @@
+body {
+  background-image: url("../images/adminbackground.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background-attachment: fixed;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  margin-top: 95px;
+}
+
+h1 {
+  font-weight: bold;
+}
